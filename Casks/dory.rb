@@ -1,5 +1,5 @@
 cask "dory" do
-  version "0.36.0"
+  version "0.36.1"
 
   name "Dory"
   desc "The database manager for modern developers"
@@ -7,10 +7,10 @@ cask "dory" do
 
   if Hardware::CPU.intel?
     url "https://github.com/dorylab/dory/releases/download/v#{version}/Dory-#{version}-x64.dmg"
-    sha256 "9c6903d5056f2fa05bc103910a90148f3a0d7e47f28a593de81051a539621f34"
+    sha256 "42cd41cf6dc01f03360449131f944eef29a7d94b797594f953098fe8edd3fec4"
   else
     url "https://github.com/dorylab/dory/releases/download/v#{version}/Dory-#{version}-arm64.dmg"
-    sha256 "b82c9b8f8b428bca56d6b0a506f75babdf7e469e907d6ef2dff6b492ce8de867"
+    sha256 "0bd839a3a62b58aad47fff12683404bc3a110c6df435ce17a95bbaa0587f90d9"
   end
 
   app "Dory.app"
